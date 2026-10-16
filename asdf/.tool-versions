@@ -1,6 +1,6 @@
-nodejs 24.21.0
-golang 1.27.1
+nodejs 24.22.0
+golang 1.27.2
 lua 5.1.5
-python 3.14.7
-terraform 1.16.2
+python 3.15.0
+terraform 1.16.6
 flutter 3.47.4-stable
