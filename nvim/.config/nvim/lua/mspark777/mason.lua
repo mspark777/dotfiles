@@ -10,7 +10,7 @@ local tool_list = {
 	"yaml-language-server",
 	"docker-compose-language-service",
 	"dockerfile-language-server",
-	"taplo",
+	"tombi",
 	"graphql-language-service-cli",
 	"jq-lsp",
 	"tailwindcss-language-server",
